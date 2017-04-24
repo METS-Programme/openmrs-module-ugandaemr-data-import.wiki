@@ -2,5 +2,8 @@ This UgandaEMR DHIS2 application enables the importing of data prepared from Uga
 
 The DHIS2 Importer is customized to import data for Uganda health data collection forms
 
-
 For more information email emukooyo@gmail.com 
+
+_Core Code Contributors_
+* Charles Olupot (colupot@musph.ac.ug)
+* Jonathan Mpango (jmpango@musph.ac.ug)
