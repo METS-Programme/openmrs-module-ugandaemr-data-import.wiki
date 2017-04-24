@@ -1,1 +1,1 @@
-Welcome to the ugandaemr-dhis2-import wiki!
+Welcome to the  wiki!
